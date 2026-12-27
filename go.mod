@@ -2,7 +2,7 @@ module xdp-example
 
 go 1.25.0
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	github.com/cilium/ebpf v0.22.0
